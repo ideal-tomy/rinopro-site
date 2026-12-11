@@ -173,7 +173,7 @@ async function renderInteractiveExperience(
 
 /** 旧おすすめデモ slug → 後継の外部デモ URL */
 const LEGACY_SHOWCASE_REDIRECTS: Record<string, string> = {
-  "shift-auto": "https://obs-demo.vercel.app/",
+  "shift-auto": "https://obs-demo.gembashift.com/",
   "hr-evaluation-support": "https://openestate-demo.gembashift.com/",
 };
 

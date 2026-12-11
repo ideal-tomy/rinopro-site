@@ -15,8 +15,8 @@
 | 社内ナレッジAI | internal-knowledge-demo.vercel.app | ソースでROIリンクのブランド指定欠落を確認 |
 | 建設管理 | kanri-kensetsu.vercel.app | 確認した画面で誤誘導なし。変更なし |
 | 採用 | saiyou-demo0420.vercel.app | 同上 |
-| 建物管理 | obs-demo.vercel.app | 同上 |
-| 農業 | oriza-copilot.vercel.app | 同上 |
+| 建物管理 | obs-demo.gembashift.com | 同上 |
+| 農業 | oriza-copilot.gembashift.com | 同上 |
 | 介護 | kaigo-operation-demo.vercel.app | 同上 |
 | DD | dd-demo-red.vercel.app | 同上。別サービスの試用リンクは確認対象として記録 |
 | 不動産 | openestate-demo.gembashift.com | 確認した画面で誤誘導なし。変更なし |
